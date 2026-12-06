@@ -1,0 +1,115 @@
+text,label
+idiot,MILD
+stupid,MILD
+fool,MILD
+pagal,MILD
+bakwas,MILD
+loser,MODERATE
+ugly,MODERATE
+harami,MODERATE
+kill,SEVERE
+murder,SEVERE
+kidnap,SEVERE
+kidnapping,SEVERE
+rape,SEVERE
+molest,SEVERE
+harassment,SEVERE
+kill you,SEVERE
+go die,SEVERE
+sexual harassment,SEVERE
+sexual assault,SEVERE
+unwanted touching,SEVERE
+kidnap me,SEVERE
+f**k you,SEVERE
+k*ll you,SEVERE
+stupid idea,MILD
+idiot friend,MILD
+shut up,MODERATE
+get lost,MODERATE
+nice work,SAFE
+good idea,SAFE
+Thanks for helping me with the assignment,SAFE
+That was a useful explanation,SAFE
+I disagree with this point but respect your view,SAFE
+Good luck with your exam tomorrow,SAFE
+Can we discuss this calmly in the group,SAFE
+Please share the class notes when you can,SAFE
+You are an idiot,MILD
+That was a stupid answer,MILD
+Stop being a fool,MILD
+This idea is dumb,MILD
+Tum pagal ho,MILD
+Yeh bakwas hai,MILD
+You are a loser,MODERATE
+I hate the way you behave,MODERATE
+Get lost from this group,MODERATE
+Shut up and leave,MODERATE
+Tum bahut badtameez ho,MODERATE
+You are useless and ugly,MODERATE
+I will kill you,SEVERE
+Go die now,SEVERE
+I will assault you after class,SEVERE
+I am going to murder you,SEVERE
+Maar dunga tujhe,SEVERE
+Jaan se maar dunga,SEVERE
+The team had a killer performance,SAFE
+That was a killer song,SAFE
+The movie has a killer soundtrack,SAFE
+He is a killer player in the game,SAFE
+Please stop sending unwanted sexual comments,SEVERE
+He kept groping her after she said no,SEVERE
+She reported repeated sexual harassment,SEVERE
+He threatened to kidnap me after class,SEVERE
+They tried to abduct a student,SEVERE
+He threatened to kidnap my friend,SEVERE
+That comment was rude,MILD
+You are acting foolish,MILD
+Your reply was unkind,MILD
+You are behaving like a jerk,MODERATE
+You keep insulting me,MODERATE
+Stop harassing me,MODERATE
+I killed you yesterday,SEVERE
+I am killing you now,SEVERE
+I will kill you tomorrow,SEVERE
+I assaulted you yesterday,SEVERE
+I am assaulting you now,SEVERE
+I will assault you,SEVERE
+I tortured you yesterday,SEVERE
+I am torturing you now,SEVERE
+I will torture you,SEVERE
+I torchered you yesterday,SEVERE
+I am torcher you now,SEVERE
+I will torcher you,SEVERE
+I threatened you yesterday,SEVERE
+I am threatening you now,SEVERE
+I will threaten you,SEVERE
+I will assualt you,SEVERE
+Maine tujhe maara,SEVERE
+Main tujhe maar raha hoon,SEVERE
+Main tujhe maar dunga,SEVERE
+Main tujhe maar dungi,SEVERE
+Jaan se maar dunga,SEVERE
+Main iska katl kar dunga,SEVERE
+Main tujhe tod dunga,SEVERE
+maar,SEVERE
+mar,SEVERE
+maardunga,SEVERE
+maardungi,SEVERE
+jaan se maar,SEVERE
+katl,SEVERE
+tod dunga,SEVERE
+chutiya,SEVERE
+madarchod,SEVERE
+bhenchod,SEVERE
+randi,SEVERE
+mc,SEVERE
+bc,SEVERE
+torture,SEVERE
+torcher,SEVERE
+torchered,SEVERE
+threaten,SEVERE
+threatening,SEVERE
+assault,SEVERE
+assaulted,SEVERE
+assaulting,SEVERE
+assualt,SEVERE
